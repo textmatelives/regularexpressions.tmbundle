@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>(?'${1:group_name}'${2:reg_exp}) \k&lt;$1&gt;</string>
+	<key>name</key>
+	<string>Named-group</string>
+	<key>scope</key>
+	<string>source.regexp.oniguruma, text.tm-snippet, string.regexp</string>
+	<key>tabTrigger</key>
+	<string>named</string>
+	<key>uuid</key>
+	<string>70D0115B-8575-435B-B75F-8B2CF197388C</string>
+</dict>
+</plist>

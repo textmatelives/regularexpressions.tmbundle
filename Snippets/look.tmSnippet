@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>(?=${1:look_ahead_for})</string>
+	<key>name</key>
+	<string>Look-ahead</string>
+	<key>scope</key>
+	<string>source.regexp.oniguruma, text.tm-snippet, string.regexp</string>
+	<key>tabTrigger</key>
+	<string>look</string>
+	<key>uuid</key>
+	<string>1E5B3271-8164-4F49-8C7D-58633505A3BA</string>
+</dict>
+</plist>
